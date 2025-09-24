@@ -1,0 +1,41 @@
+body {
+	background-color: #FECEFE;
+	font-family: Monotype Corsiva;
+	font-size: 16px;
+}
+
+h1 {
+	color: #7400A2;
+	font-family: Cooper Black;
+	text-align: center;
+	text-shadow: 100px;	
+}
+
+h4 {
+	text-align: center;
+	font-family: Brush Script MT;
+}
+
+div {
+	display: flex;
+	background-color: #97FFFF;
+	width: 1000px;
+	margin: 0 auto;
+	text-align: center;
+	padding: 20px;
+	border-radius: 15px;
+}
+
+button {
+	display: block;
+	margin: 40px auto;
+	padding: 10px;
+	border-radius: 50pX;
+	background-color: blue;
+	color: #FECEFE;
+	cursor: pointer;
+}
+
+p {
+	font-size: 16px;
+}
